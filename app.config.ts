@@ -4,7 +4,7 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
   ssr: true,
   server: {
-    preset: "node-server",
+    preset: "vercel",
   },
   vite: {
     plugins: [tailwindcss()],
