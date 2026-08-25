@@ -4,6 +4,7 @@
 // ---------------------------------------------------------------------------
 
 import type { PrimitiveType } from "~/ecs/types";
+import { downloadHtml } from "~/export/emit-html";
 
 interface Props {
   onSpawn: (k: PrimitiveType) => void;
@@ -43,6 +44,14 @@ export function Toolbar(props: Props) {
           {t.label}
         </button>
       ))}
+
+      <button
+        class="rounded-lg px-2 py-1.5 text-sm text-text transition hover:bg-panel-2"
+        onClick={() => downloadHtml()}
+        title="Export as standalone .html"
+      >
+        ⬇ Export .html
+      </button>
 
       <div class="my-1 h-px bg-border" />
 
